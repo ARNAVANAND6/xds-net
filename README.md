@@ -39,20 +39,30 @@ An audit of the V4 split (`baseline_v4/leakage_audit.json`) found that all 347 t
 - 19 experiment configurations: backbones (DenseNet121, ResNet50, EfficientNetB0, MobileNetV2), SE and CBAM attention, head variants, fine-tuning depth, and imbalance strategies (weighted CE, focal loss, balanced sampling).
 - Model selection on validation subjects only; subject-cluster bootstrap confidence intervals; slice- and subject-level metrics; calibration.
 
-v7 results are not in this repository yet. Full protocol, layout and run instructions: [docs/V7_PROTOCOL.md](docs/V7_PROTOCOL.md).
+Full protocol, layout and run instructions: [docs/V7_PROTOCOL.md](docs/V7_PROTOCOL.md).
+
+## Subject-level experiments in progress (`improved/`)
+
+`improved/` holds the subject-independent experiment programme that is currently running: 53 test, 52 validation and 242 training subjects, with ablations on loss (cross-entropy, weighted, focal, balanced sampling), attention (SE, CBAM), head size and fine-tuning depth. Per-run configs, training histories, metrics and predictions are in `improved/results/runs/`, and every change and incident is logged in [improved/docs/EXPERIMENT_LOG.md](improved/docs/EXPERIMENT_LOG.md).
+
+Early runs show that performance on unseen patients is far lower than the image-level figures, especially for the Very mild and Mild classes. The final configuration has not been selected yet, so these numbers are not final results.
 
 ## Repository layout
 
 ```
-xdsnet/          core library: data, pipeline, models, losses, metrics, explainability
-scripts/         index check, cache, splits, train, evaluate, select, explain, tables
-configs/         base settings and one JSON per experiment
-splits/          committed subject-level split manifests
-baseline_v4/     reconstructed V4 split, reported results and leakage audit
-notebooks/       v5_final.ipynb: combined two-dataset DenseNet121 experiment (~98k images)
+notebooks/       development history: v1, actual model, v4 (paper model), v5 (two datasets, ~98k images), v6 (subject split)
+models/          trained Keras models: final DenseNet121 (V4, paper) and an earlier baseline CNN
+baseline_v4/     reconstructed V4 split, test predictions, reported results and leakage audit
+xdsnet/          v7 core library: data, pipeline, models, losses, metrics, explainability
+scripts/         v7 index check, cache, splits, train, evaluate, select, explain, tables
+configs/         v7 base settings and one JSON per experiment
+splits/          v7 subject-level split manifests
 tests/           unit tests for the non-TensorFlow parts
-run_all.ps1      full experiment programme in dependency order
+run_all.ps1      v7 experiment programme in dependency order
+improved/        subject-level experiment programme being run, with per-run results and experiment log
 ```
+
+The trained model in `models/final_densenet121_dementia_model.keras` is the V4 paper model (image-level split). Load it with `tf.keras.models.load_model(path, compile=False)`; class order is in `models/densenet121_class_names.json`.
 
 ## Quick start
 

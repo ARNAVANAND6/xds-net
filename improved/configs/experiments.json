@@ -1,0 +1,144 @@
+{
+ "smoke": [
+  {
+   "name": "smoke",
+   "protocol": "holdout",
+   "epochs1": 1,
+   "epochs2": 1,
+   "images_per_epoch": 640,
+   "patience": 1
+  }
+ ],
+ "imbalance": [
+  {
+   "name": "A_ce",
+   "protocol": "holdout"
+  },
+  {
+   "name": "A_weighted",
+   "protocol": "holdout",
+   "loss": "weighted"
+  },
+  {
+   "name": "A_focal",
+   "protocol": "holdout",
+   "loss": "focal"
+  },
+  {
+   "name": "A_balanced",
+   "protocol": "holdout",
+   "sampling": "balanced"
+  }
+ ],
+ "arch": [
+  {
+   "name": "B_compact",
+   "protocol": "holdout",
+   "head": "compact"
+  },
+  {
+   "name": "B_se",
+   "protocol": "holdout",
+   "attn": "se"
+  },
+  {
+   "name": "B_cbam",
+   "protocol": "holdout",
+   "attn": "cbam"
+  }
+ ],
+ "finetune": [
+  {
+   "name": "C_frozen",
+   "protocol": "holdout",
+   "finetune": 0
+  },
+  {
+   "name": "C_all",
+   "protocol": "holdout",
+   "finetune": -1
+  }
+ ],
+ "input": [
+  {
+   "name": "D_brain",
+   "protocol": "holdout",
+   "input": "brain"
+  },
+  {
+   "name": "D_flipAP",
+   "protocol": "holdout",
+   "flip": "ap"
+  }
+ ],
+ "bench": [
+  {
+   "name": "E_resnet50",
+   "protocol": "holdout",
+   "backbone": "resnet50"
+  },
+  {
+   "name": "E_effnetb0",
+   "protocol": "holdout",
+   "backbone": "efficientnetb0"
+  },
+  {
+   "name": "E_mobilenetv2",
+   "protocol": "holdout",
+   "backbone": "mobilenetv2"
+  }
+ ],
+ "leak": [
+  {
+   "name": "L_image_split",
+   "protocol": "image"
+  }
+ ],
+ "base_seeds": [
+  {
+   "name": "A_ce_s43",
+   "protocol": "holdout",
+   "seed": 43
+  },
+  {
+   "name": "A_ce_s44",
+   "protocol": "holdout",
+   "seed": 44
+  }
+ ],
+ "cv_base": [
+  {
+   "name": "CV_base_f0",
+   "protocol": "cv",
+   "fold": 0
+  },
+  {
+   "name": "CV_base_f1",
+   "protocol": "cv",
+   "fold": 1
+  },
+  {
+   "name": "CV_base_f2",
+   "protocol": "cv",
+   "fold": 2
+  },
+  {
+   "name": "CV_base_f3",
+   "protocol": "cv",
+   "fold": 3
+  },
+  {
+   "name": "CV_base_f4",
+   "protocol": "cv",
+   "fold": 4
+  }
+ ],
+ "cam_base": [
+  {
+   "name": "X_base_cam",
+   "protocol": "holdout",
+   "seed": 42,
+   "save": true
+  }
+ ]
+}

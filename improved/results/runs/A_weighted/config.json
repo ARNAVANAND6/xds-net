@@ -1,0 +1,21 @@
+{
+ "backbone": "densenet121",
+ "head": "orig",
+ "attn": null,
+ "loss": "weighted",
+ "sampling": "natural",
+ "finetune": 60,
+ "input": "raw",
+ "flip": "lr",
+ "epochs1": 6,
+ "epochs2": 8,
+ "images_per_epoch": 12000,
+ "lr1": 0.001,
+ "lr2": 1e-05,
+ "bs": 32,
+ "patience": 3,
+ "protocol": "holdout",
+ "fold": 0,
+ "seed": 42,
+ "name": "A_weighted"
+}

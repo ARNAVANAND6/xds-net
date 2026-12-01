@@ -1,0 +1,42 @@
+SUBJECT LEVEL - hold-out
+holdout             train  val  test
+class_name                          
+Mild Dementia          15    3     3
+Moderate Dementia       1    0     1
+Non Demented          186   40    40
+Very mild Dementia     40    9     9
+
+IMAGE LEVEL - hold-out
+holdout             train    val  test
+class_name                            
+Mild Dementia        3599    732   671
+Moderate Dementia     244      0   244
+Non Demented        47458  10187  9577
+Very mild Dementia   9394   2135  2196
+
+SUBJECT LEVEL - 5-fold CV (test fold)
+fold                 0   1   2   3   4
+class_name                            
+Mild Dementia        4   4   4   4   5
+Moderate Dementia    1   1   0   0   0
+Non Demented        54  53  53  53  53
+Very mild Dementia  11  12  12  12  11
+
+IMAGE LEVEL - 5-fold
+fold                    0      1      2      3      4
+class_name                                           
+Mild Dementia         976    976    915    976   1159
+Moderate Dementia     244    244      0      0      0
+Non Demented        12932  13847  12627  14640  13176
+Very mild Dementia   2684   2867   2806   2806   2562
+
+Scans/sessions
+                    images  scans  sessions
+class_name                                 
+Mild Dementia         5002     82        21
+Moderate Dementia      488      8         2
+Non Demented         67222   1102       285
+Very mild Dementia   13725    225        58
+
+Overlap assertions: PASSED (hold-out and all 5 folds)
+sha256 subjects.csv 93ad5f05172249fdfd37e408d8ae704802f986364a0e2a52cfbfdda16693a158
