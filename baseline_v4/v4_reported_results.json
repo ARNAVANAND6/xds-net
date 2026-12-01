@@ -1,0 +1,50 @@
+{
+  "source": "v4_final_86K_IMAGES.ipynb outputs (identical to the IEEE draft, Tables XII-XIV)",
+  "split": "random IMAGE-LEVEL stratified 70/15/15, seed 42 (sklearn train_test_split)",
+  "valid_as": "slice-level performance with subject leakage; NOT subject-independent",
+  "test_images": 12966,
+  "accuracy": 0.9698,
+  "balanced_accuracy": 0.9351,
+  "macro_precision": 0.9807,
+  "macro_recall": 0.9351,
+  "macro_f1": 0.9566,
+  "weighted_f1": 0.9691,
+  "mcc": 0.9164,
+  "macro_roc_auc": 0.9978,
+  "micro_roc_auc": 0.9987,
+  "test_loss": 0.0826,
+  "very_mild_recall": 0.8543,
+  "params_total": 7570500,
+  "class_order": [
+    "Mild Dementia",
+    "Moderate Dementia",
+    "Non Demented",
+    "Very mild Dementia"
+  ],
+  "confusion_matrix_rows_actual": [
+    [
+      710,
+      0,
+      33,
+      8
+    ],
+    [
+      0,
+      69,
+      4,
+      0
+    ],
+    [
+      4,
+      0,
+      10037,
+      42
+    ],
+    [
+      9,
+      0,
+      291,
+      1759
+    ]
+  ]
+}

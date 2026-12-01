@@ -1,0 +1,57 @@
+{
+  "images": {
+    "test": {
+      "Non Demented": 9577,
+      "Very mild Dementia": 2196,
+      "Mild Dementia": 671,
+      "Moderate Dementia": 244
+    },
+    "train": {
+      "Non Demented": 47458,
+      "Very mild Dementia": 9394,
+      "Mild Dementia": 3599,
+      "Moderate Dementia": 244
+    },
+    "val": {
+      "Non Demented": 10187,
+      "Very mild Dementia": 2135,
+      "Mild Dementia": 732,
+      "Moderate Dementia": 0
+    }
+  },
+  "subjects": {
+    "test": {
+      "Non Demented": 40,
+      "Very mild Dementia": 9,
+      "Mild Dementia": 3,
+      "Moderate Dementia": 1
+    },
+    "train": {
+      "Non Demented": 186,
+      "Very mild Dementia": 40,
+      "Mild Dementia": 15,
+      "Moderate Dementia": 1
+    },
+    "val": {
+      "Non Demented": 40,
+      "Very mild Dementia": 9,
+      "Mild Dementia": 3,
+      "Moderate Dementia": 0
+    }
+  },
+  "image_fraction": {
+    "test": 0.1468,
+    "train": 0.7022,
+    "val": 0.151
+  },
+  "subject_fraction": {
+    "test": 0.1527,
+    "train": 0.6974,
+    "val": 0.1499
+  },
+  "seed": 42,
+  "notes": [
+    "Grouping unit = subject (OAS1_xxxx); MR1/MR2 sessions and all mpr runs stay together.",
+    "Moderate Dementia has only 2 subjects: 1 in train, 1 in test, none in validation."
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "_doc": "Square-root (tempered) class weights.",
+  "imbalance": "class_weight",
+  "class_weight_power": 0.5
+}

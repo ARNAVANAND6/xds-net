@@ -1,0 +1,7 @@
+{
+  "_doc": "SE attention on the final DenseNet map.",
+  "attention": "se",
+  "inherit": [
+    "results/selected/imbalance.json"
+  ]
+}

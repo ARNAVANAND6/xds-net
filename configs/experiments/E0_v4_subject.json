@@ -1,0 +1,5 @@
+{
+  "_doc": "V4/paper model unchanged except the subject-level split. Selection on val CE, as close to V4 (val loss) as possible.",
+  "monitor": "val_ce",
+  "monitor_mode": "min"
+}

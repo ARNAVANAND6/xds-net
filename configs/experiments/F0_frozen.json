@@ -1,0 +1,8 @@
+{
+  "_doc": "No fine-tuning (stage 1 only).",
+  "fine_tune": false,
+  "inherit": [
+    "results/selected/imbalance.json",
+    "results/selected/architecture.json"
+  ]
+}

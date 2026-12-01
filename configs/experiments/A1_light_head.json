@@ -1,0 +1,7 @@
+{
+  "_doc": "Lighter head.",
+  "head": "light",
+  "inherit": [
+    "results/selected/imbalance.json"
+  ]
+}

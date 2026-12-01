@@ -1,0 +1,39 @@
+{
+  "file_index": "splits/file_index.csv",
+  "holdout_subjects": "splits/holdout_subjects.csv",
+  "cv_subjects": "splits/cv5_subjects.csv",
+  "cache_npy": "D:/xdsnet_cache/images_{resize}_224x224.u8.npy",
+  "resize": "stretch",
+  "img_size": [
+    224,
+    224
+  ],
+  "task": 4,
+  "backbone": "densenet121",
+  "pretrained": "imagenet",
+  "head": "v4",
+  "attention": "none",
+  "augmentation": {
+    "flip": true,
+    "rotation": 0.03,
+    "zoom": 0.06,
+    "contrast": 0.08
+  },
+  "loss": "ce",
+  "label_smoothing": 0.0,
+  "imbalance": "none",
+  "batch_size": 32,
+  "lr_stage1": 0.001,
+  "lr_stage2": 1e-05,
+  "epochs_stage1": 12,
+  "epochs_stage2": 15,
+  "fine_tune": true,
+  "fine_tune_last_n": 60,
+  "early_stop_patience": 5,
+  "lr_patience": 2,
+  "lr_factor": 0.25,
+  "monitor": "val_macro_f1",
+  "monitor_mode": "max",
+  "train_runs": "all",
+  "deterministic_ops": false
+}

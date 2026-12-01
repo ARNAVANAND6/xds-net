@@ -1,0 +1,262 @@
+{
+  "fold0": {
+    "images": {
+      "test": {
+        "Non Demented": 13664,
+        "Very mild Dementia": 2562,
+        "Mild Dementia": 915,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 45689,
+        "Very mild Dementia": 9516,
+        "Mild Dementia": 3355,
+        "Moderate Dementia": 488
+      },
+      "val": {
+        "Non Demented": 7869,
+        "Very mild Dementia": 1647,
+        "Mild Dementia": 732,
+        "Moderate Dementia": 0
+      }
+    },
+    "subjects": {
+      "test": {
+        "Non Demented": 54,
+        "Very mild Dementia": 11,
+        "Mild Dementia": 4,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 180,
+        "Very mild Dementia": 40,
+        "Mild Dementia": 14,
+        "Moderate Dementia": 2
+      },
+      "val": {
+        "Non Demented": 32,
+        "Very mild Dementia": 7,
+        "Mild Dementia": 3,
+        "Moderate Dementia": 0
+      }
+    },
+    "image_fraction": {
+      "test": 0.1983,
+      "train": 0.6831,
+      "val": 0.1186
+    },
+    "subject_fraction": {
+      "test": 0.1988,
+      "train": 0.6801,
+      "val": 0.121
+    }
+  },
+  "fold1": {
+    "images": {
+      "test": {
+        "Non Demented": 12810,
+        "Very mild Dementia": 2562,
+        "Mild Dementia": 976,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 46665,
+        "Very mild Dementia": 9516,
+        "Mild Dementia": 3294,
+        "Moderate Dementia": 488
+      },
+      "val": {
+        "Non Demented": 7747,
+        "Very mild Dementia": 1647,
+        "Mild Dementia": 732,
+        "Moderate Dementia": 0
+      }
+    },
+    "subjects": {
+      "test": {
+        "Non Demented": 53,
+        "Very mild Dementia": 11,
+        "Mild Dementia": 4,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 181,
+        "Very mild Dementia": 40,
+        "Mild Dementia": 14,
+        "Moderate Dementia": 2
+      },
+      "val": {
+        "Non Demented": 32,
+        "Very mild Dementia": 7,
+        "Mild Dementia": 3,
+        "Moderate Dementia": 0
+      }
+    },
+    "image_fraction": {
+      "test": 0.1891,
+      "train": 0.6937,
+      "val": 0.1171
+    },
+    "subject_fraction": {
+      "test": 0.196,
+      "train": 0.683,
+      "val": 0.121
+    }
+  },
+  "fold2": {
+    "images": {
+      "test": {
+        "Non Demented": 14396,
+        "Very mild Dementia": 2806,
+        "Mild Dementia": 915,
+        "Moderate Dementia": 244
+      },
+      "train": {
+        "Non Demented": 44408,
+        "Very mild Dementia": 9211,
+        "Mild Dementia": 3416,
+        "Moderate Dementia": 244
+      },
+      "val": {
+        "Non Demented": 8418,
+        "Very mild Dementia": 1708,
+        "Mild Dementia": 671,
+        "Moderate Dementia": 0
+      }
+    },
+    "subjects": {
+      "test": {
+        "Non Demented": 53,
+        "Very mild Dementia": 12,
+        "Mild Dementia": 4,
+        "Moderate Dementia": 1
+      },
+      "train": {
+        "Non Demented": 181,
+        "Very mild Dementia": 39,
+        "Mild Dementia": 14,
+        "Moderate Dementia": 1
+      },
+      "val": {
+        "Non Demented": 32,
+        "Very mild Dementia": 7,
+        "Mild Dementia": 3,
+        "Moderate Dementia": 0
+      }
+    },
+    "image_fraction": {
+      "test": 0.2124,
+      "train": 0.6627,
+      "val": 0.1249
+    },
+    "subject_fraction": {
+      "test": 0.2017,
+      "train": 0.6772,
+      "val": 0.121
+    }
+  },
+  "fold3": {
+    "images": {
+      "test": {
+        "Non Demented": 13237,
+        "Very mild Dementia": 2928,
+        "Mild Dementia": 976,
+        "Moderate Dementia": 244
+      },
+      "train": {
+        "Non Demented": 45445,
+        "Very mild Dementia": 9150,
+        "Mild Dementia": 3355,
+        "Moderate Dementia": 244
+      },
+      "val": {
+        "Non Demented": 8540,
+        "Very mild Dementia": 1647,
+        "Mild Dementia": 671,
+        "Moderate Dementia": 0
+      }
+    },
+    "subjects": {
+      "test": {
+        "Non Demented": 53,
+        "Very mild Dementia": 12,
+        "Mild Dementia": 4,
+        "Moderate Dementia": 1
+      },
+      "train": {
+        "Non Demented": 181,
+        "Very mild Dementia": 39,
+        "Mild Dementia": 14,
+        "Moderate Dementia": 1
+      },
+      "val": {
+        "Non Demented": 32,
+        "Very mild Dementia": 7,
+        "Mild Dementia": 3,
+        "Moderate Dementia": 0
+      }
+    },
+    "image_fraction": {
+      "test": 0.2011,
+      "train": 0.6733,
+      "val": 0.1256
+    },
+    "subject_fraction": {
+      "test": 0.2017,
+      "train": 0.6772,
+      "val": 0.121
+    }
+  },
+  "fold4": {
+    "images": {
+      "test": {
+        "Non Demented": 13115,
+        "Very mild Dementia": 2867,
+        "Mild Dementia": 1220,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 45750,
+        "Very mild Dementia": 9211,
+        "Mild Dementia": 3294,
+        "Moderate Dementia": 488
+      },
+      "val": {
+        "Non Demented": 8357,
+        "Very mild Dementia": 1647,
+        "Mild Dementia": 488,
+        "Moderate Dementia": 0
+      }
+    },
+    "subjects": {
+      "test": {
+        "Non Demented": 53,
+        "Very mild Dementia": 12,
+        "Mild Dementia": 5,
+        "Moderate Dementia": 0
+      },
+      "train": {
+        "Non Demented": 181,
+        "Very mild Dementia": 39,
+        "Mild Dementia": 14,
+        "Moderate Dementia": 2
+      },
+      "val": {
+        "Non Demented": 32,
+        "Very mild Dementia": 7,
+        "Mild Dementia": 2,
+        "Moderate Dementia": 0
+      }
+    },
+    "image_fraction": {
+      "test": 0.199,
+      "train": 0.6796,
+      "val": 0.1214
+    },
+    "subject_fraction": {
+      "test": 0.2017,
+      "train": 0.6801,
+      "val": 0.1182
+    }
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "_doc": "GAP+GMP head.",
+  "head": "gapgmp",
+  "inherit": [
+    "results/selected/imbalance.json"
+  ]
+}

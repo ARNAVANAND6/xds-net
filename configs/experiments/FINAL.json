@@ -1,0 +1,8 @@
+{
+  "_doc": "Final improved XDS-Net = choices selected on validation in phases 1-3.",
+  "inherit": [
+    "results/selected/imbalance.json",
+    "results/selected/architecture.json",
+    "results/selected/finetune.json"
+  ]
+}

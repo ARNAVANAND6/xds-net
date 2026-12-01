@@ -1,0 +1,8 @@
+{
+  "backbone": "mobilenetv2",
+  "fine_tune_last_n": null,
+  "fine_tune_fraction": 0.14,
+  "inherit": [
+    "results/selected/imbalance.json"
+  ]
+}

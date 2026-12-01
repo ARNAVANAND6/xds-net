@@ -1,0 +1,9 @@
+{
+  "_doc": "FINAL with aspect-preserving padding instead of stretching.",
+  "resize": "pad",
+  "inherit": [
+    "results/selected/imbalance.json",
+    "results/selected/architecture.json",
+    "results/selected/finetune.json"
+  ]
+}

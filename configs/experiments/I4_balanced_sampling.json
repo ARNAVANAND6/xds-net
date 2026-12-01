@@ -1,0 +1,5 @@
+{
+  "_doc": "Class-balanced sampling with replacement, sqrt-tempered.",
+  "imbalance": "balanced_sampling",
+  "sampling_power": 0.5
+}

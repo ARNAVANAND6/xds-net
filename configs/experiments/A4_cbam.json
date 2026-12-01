@@ -1,0 +1,7 @@
+{
+  "_doc": "CBAM attention on the final DenseNet map.",
+  "attention": "cbam",
+  "inherit": [
+    "results/selected/imbalance.json"
+  ]
+}

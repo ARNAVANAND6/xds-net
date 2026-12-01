@@ -1,0 +1,8 @@
+{
+  "_doc": "Fine-tune last 120 layers.",
+  "fine_tune_last_n": 120,
+  "inherit": [
+    "results/selected/imbalance.json",
+    "results/selected/architecture.json"
+  ]
+}

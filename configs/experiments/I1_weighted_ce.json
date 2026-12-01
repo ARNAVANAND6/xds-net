@@ -1,0 +1,6 @@
+{
+  "_doc": "Balanced class weights (paper Eq. 4), capped at 8.",
+  "imbalance": "class_weight",
+  "class_weight_power": 1.0,
+  "class_weight_cap": 8.0
+}

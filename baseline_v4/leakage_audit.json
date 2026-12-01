@@ -1,0 +1,27 @@
+{
+ "subjects_per_class": {
+  "Non Demented": 266,
+  "Very mild Dementia": 58,
+  "Mild Dementia": 21,
+  "Moderate Dementia": 2
+ },
+ "subjects_total": 347,
+ "images_per_subject": {
+  "count": 347.0,
+  "mean": 249.1,
+  "std": 62.1,
+  "min": 122.0,
+  "25%": 244.0,
+  "50%": 244.0,
+  "75%": 244.0,
+  "max": 488.0
+ },
+ "subjects_with_MR2": 19,
+ "test_subjects": 347,
+ "test_subjects_also_in_train": 347,
+ "val_subjects_also_in_train": 347,
+ "test_imgs_with_same_slice_other_run_in_train_pct": 96.38,
+ "test_imgs_with_adjacent_slice_same_run_in_train_pct": 90.42,
+ "test_imgs_with_either_pct": 99.59,
+ "train_imgs_per_test_subject_median": 170
+}
